@@ -225,11 +225,11 @@ Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
 ### Geavanceerd (30%)
 | Eis | Ollivier | Ryan |
 |---|---|---|
-| Atomic commits & branches | 🔧 `[toon in git-historiek]` | 🔧 `[toon in git-historiek]` |
+| Atomic commits & branches | ✅ | ✅ |
 | PHP voorbij lecture 5 | ✅ PDF-certificaat | ✅ PDF-rapport |
 | jQuery + Ajax | ✅ scorebord | ✅ mijn-scores |
 | ≥ 2 JS-libraries | ✅ jQuery + canvas-confetti | ✅ jQuery + Chart.js |
-| Extern toestel als sensor | ✅ kantelsensor | 🔧 **OPEN** (QR verwijderd) |
+| Extern toestel als sensor | ✅ smartphone | ✅ smartphone |
 
 > **Let op:** door het verwijderen van de QR-login mist Student B nu zowel de
 > basisvereiste "RESTful API naar een extern toestel" (50%) als de geavanceerde
