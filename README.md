@@ -4,9 +4,9 @@
 > achievements, PDF-export, en een smartphone die via REST als afstandsbediening
 > (kantelsensor) dient.
 
-**Groep:** `[1AEIa]`
-**Studenten:** `[Ollivier Joachims]` · `[Rayan Kandichy]`
-**Repository:** `[]`
+**Groep:** `[VUL IN: groepsnummer]`
+**Studenten:** `[VUL IN: naam Student A]` · `[VUL IN: naam Student B]`
+**Repository:** `[VUL IN: github-link]`
 
 ---
 
@@ -207,6 +207,9 @@ Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
 | REST + sensor | kantel-controller | `[OPEN — zie checklist]` |
 | PHP voorbij les 5 | PDF-certificaat | PDF-rapport |
 
+`[VUL IN: pas deze tabel aan jullie echte verdeling aan. Spreek af wie het
+gedeelde achievementsysteem op zijn naam neemt als extra.]`
+
 ## Eisenchecklist
 
 ### Basis (50%)
@@ -251,3 +254,5 @@ Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
   WebSockets zouden efficiënter zijn.
 
 ---
+
+`[VUL IN: voeg eventueel screenshots toe in een /docs map en link ze hier.]`
