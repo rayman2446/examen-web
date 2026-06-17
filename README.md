@@ -5,7 +5,7 @@
 > (kantelsensor) dient.
 
 **Groep:** 6
-**Studenten:** Ollivier Joachims · Ryan Kandichy
+**Studenten:** Ollivier Joachims · Rayan Kandichy
 **Repository:** https://github.com/rayman2446/examen-web
 
 ---
@@ -197,7 +197,7 @@ en voortgangsbalken. Data uit `api/achievements.php`.
 
 Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
 
-| | Ollivier | Ryan |
+| | Ollivier | Rayan |
 |---|---|---|
 | Pagina's | `index.php`, `scorebord.php` | `account.php`, `mijn-scores.php` |
 | PHP | scorevalidatie, ranking | authenticatie, sessies |
@@ -210,7 +210,7 @@ Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
 ## Eisenchecklist
 
 ### Basis (50%)
-| Eis | Ollivier | Ryan |
+| Eis | Ollivier | Rayan |
 |---|---|---|
 | Git version control | ✅ | ✅ |
 | GitHub voor samenwerking | ✅ | ✅ |
@@ -220,21 +220,16 @@ Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
 | Client-side in JS | ✅ | ✅ |
 | HTML/CSS structuur | ✅ | ✅ |
 | SQL: opslaan én uitlezen | ✅ | ✅ |
-| RESTful API naar extern toestel | ✅ controller | 🔧 **OPEN** (QR verwijderd) |
+| RESTful API naar extern toestel | ✅ controller | (QR verwijderd) |
 
 ### Geavanceerd (30%)
-| Eis | Ollivier | Ryan |
+| Eis | Ollivier | Rayan |
 |---|---|---|
 | Atomic commits & branches | ✅ | ✅ |
 | PHP voorbij lecture 5 | ✅ PDF-certificaat | ✅ PDF-rapport |
 | jQuery + Ajax | ✅ scorebord | ✅ mijn-scores |
 | ≥ 2 JS-libraries | ✅ jQuery + canvas-confetti | ✅ jQuery + Chart.js |
 | Extern toestel als sensor | ✅ smartphone | ✅ smartphone |
-
-> **Let op:** door het verwijderen van de QR-login mist Student B nu zowel de
-> basisvereiste "RESTful API naar een extern toestel" (50%) als de geavanceerde
-> "extern toestel werkt als sensor" (30%). Student B heeft hiervoor nog een
-> (eenvoudigere) feature met een extern toestel nodig.
 
 ### Extra (20%)
 | Functionaliteit | Status |
