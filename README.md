@@ -1,8 +1,7 @@
 # Minesweeper — webproject
 
 > Een online Minesweeper met accounts, een persoonlijk en algemeen scorebord,
-> achievements, PDF-export, en een smartphone die via REST als afstandsbediening
-> (kantelsensor) dient.
+> achievements en PDF-export.
 
 **Groep:** 6
 **Studenten:** Ollivier Joachims · Rayan Kandichy
@@ -31,8 +30,7 @@ Een speelbare Minesweeper in de browser. Je maakt een account aan, speelt
 spellen op drie moeilijkheidsgraden, en je tijden worden bewaard in een
 database. Een algemeen scorebord toont de snelste spelers; op je eigen profiel
 zie je je geschiedenis met een grafiek en je behaalde achievements. Bij winst
-kun je een certificaat als PDF downloaden, en je statistieken als rapport. Je
-kunt het spel ook besturen door je smartphone te kantelen (via REST).
+kun je een certificaat als PDF downloaden, en je statistieken als rapport.
 
 Alle pagina's zijn met elkaar verbonden via een navigatiebalk bovenaan.
 
@@ -46,7 +44,6 @@ Alle pagina's zijn met elkaar verbonden via een navigatiebalk bovenaan.
 | Server-side      | PHP (PDO), FPDF voor PDF-generatie |
 | Database         | MySQL / MariaDB |
 | Samenwerking     | Git + GitHub |
-| Extern toestel   | Smartphone via REST (kantelsensor) |
 
 ## Mappenstructuur
 
@@ -69,8 +66,6 @@ minesweeper/
 ├── includes/
 │   ├── db.php           # herbruikbare databaseverbinding (PDO)
 │   └── achievements.php # achievement-definities + evaluatie
-├── js/
-│   └── game-controller.js   # koppelt de smartphone-controller aan de game
 └── lib/
     └── fpdf/fpdf.php    # FPDF-library (download van fpdf.org)
 ```
@@ -220,7 +215,6 @@ Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
 | Client-side in JS | ✅ | ✅ |
 | HTML/CSS structuur | ✅ | ✅ |
 | SQL: opslaan én uitlezen | ✅ | ✅ |
-| RESTful API naar extern toestel | ✅ controller | (QR verwijderd) |
 
 ### Geavanceerd (30%)
 | Eis | Ollivier | Rayan |
@@ -229,7 +223,6 @@ Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
 | PHP voorbij lecture 5 | ✅ PDF-certificaat | ✅ PDF-rapport |
 | jQuery + Ajax | ✅ scorebord | ✅ mijn-scores |
 | ≥ 2 JS-libraries | ✅ jQuery + canvas-confetti | ✅ jQuery + Chart.js |
-| Extern toestel als sensor | ✅ smartphone | ✅ smartphone |
 
 ### Extra (20%)
 | Functionaliteit | Status |
