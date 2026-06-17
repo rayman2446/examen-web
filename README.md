@@ -82,8 +82,7 @@ minesweeper/
 6. Open het project in je browser:
    - lokaal testen: `http://localhost/minesweeper/index.php`
      (de login staat op `account.php`, bereikbaar via de navigatiebalk)
-   - **voor de kantel-controller:** open via het lokale IP van je laptop,
-     bv. `http://192.168.0.42/minesweeper/index.php`, zodat je gsm de pagina kan
+   - open via het lokale IP van je laptop, bv. `http://192.168.0.42/minesweeper/index.php`, zodat je gsm de pagina kan
      bereiken. Beide toestellen op hetzelfde wifi-netwerk.
 
 ## Database
