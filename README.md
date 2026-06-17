@@ -4,9 +4,9 @@
 > achievements, PDF-export, en een smartphone die via REST als afstandsbediening
 > (kantelsensor) dient.
 
-**Groep:** `[VUL IN: groepsnummer]`
-**Studenten:** `[VUL IN: naam Student A]` · `[VUL IN: naam Student B]`
-**Repository:** `[VUL IN: github-link]`
+**Groep:** 6
+**Studenten:** Ollivier Joachims · Ryan Kandichy
+**Repository:** https://github.com/rayman2446/examen-web
 
 ---
 
@@ -53,12 +53,12 @@ Alle pagina's zijn met elkaar verbonden via een navigatiebalk bovenaan.
 ```
 minesweeper/
 ├── README.md
-├── index.php            # de minesweeper-pagina (Student A)
-├── scorebord.php        # algemeen scorebord, jQuery + Ajax (Student A)
-├── controller.php       # bedieningspagina voor de smartphone (Student A)
-├── account.php          # registreren / inloggen / profiel (Student B)
-├── mijn-scores.php      # persoonlijke scores + Chart.js-grafiek (Student B)
-├── achievements.php     # badge-overzicht (extra)
+├── index.php            # de minesweeper-pagina 
+├── scorebord.php        # algemeen scorebord, jQuery + Ajax 
+├── controller.php       # bedieningspagina voor de smartphone 
+├── account.php          # registreren / inloggen / profiel 
+├── mijn-scores.php      # persoonlijke scores + Chart.js-grafiek 
+├── achievements.php     # badge-overzicht 
 ├── api/
 │   ├── score.php        # REST: score opslaan (POST) en uitlezen (GET)
 │   ├── controller.php   # REST: commando's tussen gsm en spelpagina
@@ -166,30 +166,30 @@ SQL-aggregatie (`COUNT`, `SUM`, `MIN(CASE ...)`, `GROUP BY`).
 
 ## Documentatie per pagina
 
-### `index.php` — Minesweeper (Student A)
+### `index.php` — Minesweeper 
 De game in vanilla JavaScript. Kernmechanismen: **flood fill**, **first-click
 safety** en **win-detectie**. Bij winst speelt een **canvas-confetti**-viering die
 meeschaalt met de moeilijkheidsgraad, wordt de score verstuurd, en verschijnt
 een link naar het PDF-certificaat.
 
-### `scorebord.php` — Algemeen scorebord (Student A)
+### `scorebord.php` — Algemeen scorebord
 Toont per niveau de snelste spelers (jQuery + Ajax, auto-refresh). Per speler
 enkel de beste tijd (`MIN(tijd)` + `GROUP BY`). Namen via `.text()` tegen XSS.
 
-### `controller.php` — Smartphone-bediening (Student A)
+### `controller.php` — Smartphone-bediening
 D-pad + actieknoppen die commando's via REST sturen; kantelbesturing leest
 `deviceorientation`. (Tilt vereist HTTPS op iOS; de knoppen werken altijd.)
 
-### `account.php` — Account (Student B)
+### `account.php` — Account
 Registreren, inloggen, profiel. Client-side validatie + Ajax naar `api/auth.php`.
 Wachtwoorden gehasht; login geeft één algemene fout (geen user enumeration);
 `session_regenerate_id()` na login.
 
-### `mijn-scores.php` — Persoonlijke scores (Student B)
+### `mijn-scores.php` — Persoonlijke scores
 Statistieken en een **Chart.js**-grafiek van je wintijden, opgehaald via
 `api/score.php?scope=mij`. Knop voor het PDF-rapport.
 
-### `achievements.php` — Achievements (extra)
+### `achievements.php` — Achievements
 Badge-raster met ontgrendelde (in kleur) en vergrendelde (gedimd) achievements,
 en voortgangsbalken. Data uit `api/achievements.php`.
 
@@ -197,7 +197,7 @@ en voortgangsbalken. Data uit `api/achievements.php`.
 
 Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
 
-| | Student A | Student B |
+| | Ollivier | Ryan |
 |---|---|---|
 | Pagina's | `index.php`, `scorebord.php` | `account.php`, `mijn-scores.php` |
 | PHP | scorevalidatie, ranking | authenticatie, sessies |
@@ -207,13 +207,10 @@ Elke student dekt de **volledige** basislijst op zijn eigen pagina's.
 | REST + sensor | kantel-controller | `[OPEN — zie checklist]` |
 | PHP voorbij les 5 | PDF-certificaat | PDF-rapport |
 
-`[VUL IN: pas deze tabel aan jullie echte verdeling aan. Spreek af wie het
-gedeelde achievementsysteem op zijn naam neemt als extra.]`
-
 ## Eisenchecklist
 
 ### Basis (50%)
-| Eis | Student A | Student B |
+| Eis | Ollivier | Ryan |
 |---|---|---|
 | Git version control | ✅ | ✅ |
 | GitHub voor samenwerking | ✅ | ✅ |
@@ -226,7 +223,7 @@ gedeelde achievementsysteem op zijn naam neemt als extra.]`
 | RESTful API naar extern toestel | ✅ controller | 🔧 **OPEN** (QR verwijderd) |
 
 ### Geavanceerd (30%)
-| Eis | Student A | Student B |
+| Eis | Ollivier | Ryan |
 |---|---|---|
 | Atomic commits & branches | 🔧 `[toon in git-historiek]` | 🔧 `[toon in git-historiek]` |
 | PHP voorbij lecture 5 | ✅ PDF-certificaat | ✅ PDF-rapport |
@@ -254,5 +251,3 @@ gedeelde achievementsysteem op zijn naam neemt als extra.]`
   WebSockets zouden efficiënter zijn.
 
 ---
-
-`[VUL IN: voeg eventueel screenshots toe in een /docs map en link ze hier.]`
