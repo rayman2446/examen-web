@@ -40,7 +40,7 @@ Alle pagina's zijn met elkaar verbonden via een navigatiebalk bovenaan.
 |------------------|----------|
 | Structuur/opmaak | HTML, CSS |
 | Client-side      | JavaScript (vanilla), jQuery, Ajax |
-| JS-libraries     | Student A: jQuery + canvas-confetti · Student B: jQuery + Chart.js |
+| JS-libraries     | ollivier: jQuery + canvas-confetti · Rayan: jQuery + Chart.js |
 | Server-side      | PHP (PDO), FPDF voor PDF-generatie |
 | Database         | MySQL / MariaDB |
 | Samenwerking     | Git + GitHub |
