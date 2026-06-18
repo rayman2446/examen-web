@@ -52,7 +52,6 @@ minesweeper/
 ├── README.md
 ├── index.php            # de minesweeper-pagina 
 ├── scorebord.php        # algemeen scorebord, jQuery + Ajax 
-├── controller.php       # bedieningspagina voor de smartphone 
 ├── account.php          # registreren / inloggen / profiel 
 ├── mijn-scores.php      # persoonlijke scores + Chart.js-grafiek 
 ├── achievements.php     # badge-overzicht 
